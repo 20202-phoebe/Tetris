@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>p5.js Tetris</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.js"></script>
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            background-color: #202028;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: sans-serif;
+            color: white;
+        }
+        main {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+        .info {
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div id="canvas-container"></div>
+        <div class="info">
+            <h1>Tetris</h1>
+            <h2>Score: <span id="score">0</span></h2>
+            <h2>Next:</h2>
+            <div id="next-container"></div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+body {
+    background-color: #202028;
+    color: #fff;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+.game-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+canvas {
+    background-color: #000;
+    border: 2px solid #fff;
+}
+
+.info {
+    text-align: left;
+}
